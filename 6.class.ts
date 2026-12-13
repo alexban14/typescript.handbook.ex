@@ -22,7 +22,7 @@ console.log(obj.getName());
 class MyClassFixed {
   name = "MyClass";
   getName = () => {
-	return this.name
+    return this.name
   };
 }
 
@@ -56,7 +56,7 @@ function fn(this: MyClass, x: number) {
 class MyClassBetter {
   name = "MyClass";
   getName(this: MyClassBetter) {
-	return this.name;
+    return this.name;
   }
 }
 
